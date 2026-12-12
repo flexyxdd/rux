@@ -1,6 +1,6 @@
 status=open
 durum=undetected
-password=1234
-password=5678
-password=abcd
-password=flexy2026
+password=flexybabapiro
+password=wenz-FD23F-FDG3F-45GDS
+password=seyf-23CDS-HFGHF-4WVFD
+surum=1.0
