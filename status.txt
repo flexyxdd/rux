@@ -3,4 +3,4 @@ durum=undetected
 password=flexybabapiro
 password=313131
 password=seyf-23CDS-HFGHF-4WVFD
-surum=1.1
+surum=1.2
